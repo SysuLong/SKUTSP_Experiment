@@ -1,0 +1,11 @@
+{
+  "method": "Independent random opaque SKU/store tokens, consistent across all splits, both datasets and mean files.",
+  "identifying_columns": [
+    "sku_id",
+    "store_id"
+  ],
+  "mapping_included": false,
+  "numeric_values_dates_and_order_preserved": true,
+  "unique_skus": 9020,
+  "unique_stores": 38
+}

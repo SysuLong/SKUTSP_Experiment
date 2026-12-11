@@ -1,0 +1,279 @@
+{
+  "skutsp_repository": "https://github.com/SysuLong/SKUTSP_model",
+  "skutsp_commit": "18355b703c75ae3f5bfaada667c488e9c144c492",
+  "baseline_source": "Author experiment implementations",
+  "files": [
+    {
+      "file": ".gitignore",
+      "source_sha256": "a74cbb805103ad69d3cd334ed8df4737805cdcea9d9fc7932920b44b55ac651b"
+    },
+    {
+      "file": "environment.yml",
+      "source_sha256": "e05fa1c0f7ce6afcc59109bcd3fc0953981ebd3f5331ab77b335465fd43ec33b"
+    },
+    {
+      "file": "LICENSE.baselines",
+      "source_sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "file": "main.py",
+      "source_sha256": "dc30a4ef5c300b93a9b6845a90a319f294b57b3b97b4f711139395cf1cdf2cfa"
+    },
+    {
+      "file": "README.md",
+      "source_sha256": "b07700f126f01ff8180846e86ac1ea682f731ae585110cad84a409bb184a8947"
+    },
+    {
+      "file": "requirements.txt",
+      "source_sha256": "1b4b25c50829fe266113c47b1ddeecc1fdd7204472491347ce0a45f8146559cf"
+    },
+    {
+      "file": "run_baselines.py",
+      "source_sha256": "a8447e06ad10982a302480a812213b99048d7c25f00d6d169ed1ac4ab4eb106f"
+    },
+    {
+      "file": "baselines/main_crossformer.py",
+      "source_sha256": "806288e1e6478161099172e672537c788f6f867e0265688cb59f3d24915cb0fc"
+    },
+    {
+      "file": "baselines/main_iTransfomer.py",
+      "source_sha256": "f1b45d6724c7921b989cea4957250a254bfeb6b2ed88c7090d1c8d3b8be42ede"
+    },
+    {
+      "file": "baselines/main_ModernTCN.py",
+      "source_sha256": "1ab2e391f615940bbd52a259ec7e3303bc6962c160bf286f21a1b984d8d80446"
+    },
+    {
+      "file": "baselines/main_MyDlinear.py",
+      "source_sha256": "142800262ef2a2c72fd632419ca7012262693bb6d7a420cdc1ca4eb5474e2b01"
+    },
+    {
+      "file": "baselines/main_PatchTST.py",
+      "source_sha256": "9987ca1ef5019e7c594af8096095729395f61bf9283f6b87926edcb6a4e46202"
+    },
+    {
+      "file": "baselines/main_PGN_MTCN.py",
+      "source_sha256": "fefa31638329b3ea8f10105d99acdff5d401d1854428bf1d896433ff85274d08"
+    },
+    {
+      "file": "baselines/main_timemixer.py",
+      "source_sha256": "ca98e6b33b366d32d251ad549212165056f5c2eb0a3bc483fdbe5bbd329a9dc5"
+    },
+    {
+      "file": "configs/Crossformer.json",
+      "source_sha256": "20dddfdabafd2616d77471caa702ca3c5a11107c57728beaf34aefc39113f0d5"
+    },
+    {
+      "file": "configs/DLinear.json",
+      "source_sha256": "cb53087aae1fc48dcc48ccc8510e8ce21f2bfc6601f29e27b4a7400bc2842a71"
+    },
+    {
+      "file": "configs/iTransformer.json",
+      "source_sha256": "05eb09f9cd2f77c87c2e518131d7479bc07db22475d773f6e57a8b90a6c7abb6"
+    },
+    {
+      "file": "configs/ModernTCN.json",
+      "source_sha256": "958facf83e6d196231f29442bbd6a56e964c8d3f7da1d262ce88f51df44851b1"
+    },
+    {
+      "file": "configs/PatchTST.json",
+      "source_sha256": "74387ecacad4cf75c9ddbd0df15d4144cf681b67e66f120512ebc76ed010647a"
+    },
+    {
+      "file": "configs/SKUTSP.json",
+      "source_sha256": "880469f28328d561b90673ce17749c609f82a78c5e3dc2a23b454bb772c12966"
+    },
+    {
+      "file": "configs/TimeMixer.json",
+      "source_sha256": "c5d23c8306747d18f8425e0a13786582c52f5fcf8a7a798d5c9cc5c812b5977b"
+    },
+    {
+      "file": "configs/TPGN.json",
+      "source_sha256": "922bab5f3f530786c8347167a1876068f93097a74585b4ea4faac63b743a0761"
+    },
+    {
+      "file": "engines/baselines/exp/exp_basic.py",
+      "source_sha256": "684b4ac65f7e93429fc1fb1b28e33737b3a9601e8291f5cdf54b5bebf4ee38e0"
+    },
+    {
+      "file": "engines/baselines/exp/exp_crossformer.py",
+      "source_sha256": "0ba7cd5001c75374462390c325b5daf1ea4234601c710d9d208ae80af4bc4b82"
+    },
+    {
+      "file": "engines/baselines/exp/exp_Dlinear.py",
+      "source_sha256": "67f8cc2d558269870688f2f02d0472af471a0566165ae3d1a09296005f368122"
+    },
+    {
+      "file": "engines/baselines/exp/exp_PGN_MTCN.py",
+      "source_sha256": "0eedd0d8f9977f5ea23bf7115fcdefc628088b86ef3f60598f093e2e13c4621e"
+    },
+    {
+      "file": "engines/baselines/layers/Autoformer_EncDec.py",
+      "source_sha256": "9e428a277128438d3305f76485bd900a00463962df1aa0b01f278e1bfeeba346"
+    },
+    {
+      "file": "engines/baselines/layers/Embed.py",
+      "source_sha256": "eb6ec601cffe12fc1760933f9353420af5d3684d99b85e4a3ff9e88e476fcb47"
+    },
+    {
+      "file": "engines/baselines/layers/iTransformer_Embed.py",
+      "source_sha256": "a299497fd13082e791ba811b23aa3198766e7c25a3c6b08f105ac13ab306f2fd"
+    },
+    {
+      "file": "engines/baselines/layers/iTransformer_SelfAttention_Family.py",
+      "source_sha256": "b437b200c2e791a5e679225278f251a2fa8cd59a6e7ddcad2d6014c5ea6bd635"
+    },
+    {
+      "file": "engines/baselines/layers/iTransformer_Transformer_EncDec.py",
+      "source_sha256": "43f955586c1e0c09af11d39a2d01e7bfb321a3f9e573156ab450266812f805be"
+    },
+    {
+      "file": "engines/baselines/layers/PatchTST_backbone.py",
+      "source_sha256": "ea3adbf6683edc18a5f42342b78773b3c27e5ebcae7eb4abcdc510072ab920da"
+    },
+    {
+      "file": "engines/baselines/layers/PatchTST_layers.py",
+      "source_sha256": "45b73ada4e7fedc332cecec6d5301127600d1d4b933b5aa72f7a87caa144b802"
+    },
+    {
+      "file": "engines/baselines/layers/RevIN.py",
+      "source_sha256": "01869f1bdc8eee6b9560108c049caa5e3cf1421b144c5481c261ed3148b135a8"
+    },
+    {
+      "file": "engines/baselines/layers/StandardNorm.py",
+      "source_sha256": "6d9cccebb0fb8c6f058a0b9aea2ec16ce81bc091214abb3b96659862578a1b13"
+    },
+    {
+      "file": "engines/baselines/models_cross/attn.py",
+      "source_sha256": "793086ed2d0c6829f365d5e05e6da00fd5aac338738db4ef6d5742cd9405a424"
+    },
+    {
+      "file": "engines/baselines/models_cross/cross_decoder.py",
+      "source_sha256": "0d76401dffc28bd6c0f781c271983cb98899b9dadd09afc393575d07ae162e60"
+    },
+    {
+      "file": "engines/baselines/models_cross/cross_embed.py",
+      "source_sha256": "e718bac79ea2e041789078a77b2971477d676cd002834ac3f3508e43888ed49d"
+    },
+    {
+      "file": "engines/baselines/models_cross/cross_encoder.py",
+      "source_sha256": "02581fbdd541892589661c5835a9df7ebbc81460d2005d00561d2bd258c6a131"
+    },
+    {
+      "file": "engines/baselines/models_cross/cross_former.py",
+      "source_sha256": "79c6d66fd71ec34f4edd1776117d3f851f1984605271d6771c4855e7d1e83c2c"
+    },
+    {
+      "file": "engines/baselines/models_Dlinear/Dlinear.py",
+      "source_sha256": "4c49f1ad6141ffb5e177a71d5729ca046e0c5385e5832fa6ec483169466eb080"
+    },
+    {
+      "file": "engines/baselines/models_PGN_MTCN/iTransformer.py",
+      "source_sha256": "1701c7751a8a67028fb77a267b501095c948561c7178123efebe10e32f5fdca2"
+    },
+    {
+      "file": "engines/baselines/models_PGN_MTCN/ModernTCN.py",
+      "source_sha256": "db560fcb0dff51d19242d6cf95d359a60d66880dac11698b8bc755e18423de30"
+    },
+    {
+      "file": "engines/baselines/models_PGN_MTCN/PatchTST.py",
+      "source_sha256": "e3ee8c6bff42d4f961e282e21824784b30f543e9910b73f79588d3ebef4c86f0"
+    },
+    {
+      "file": "engines/baselines/models_PGN_MTCN/TimeMixer.py",
+      "source_sha256": "2d32b48ae87f5189a2bb8a1852f9496cb4c2fc955823dcdd6d159103254b90a7"
+    },
+    {
+      "file": "engines/baselines/models_PGN_MTCN/TPGN.py",
+      "source_sha256": "cc5d4959c667196ff63495ba4d52daecdf684d1ef0b6170085fbc3a71af4b7d7"
+    },
+    {
+      "file": "engines/baselines/utils/masking.py",
+      "source_sha256": "b6675becbc4dda16a195426277055030bf69aec3370b65a81dccf2f01633e1d1"
+    },
+    {
+      "file": "engines/baselines/utils/metrics.py",
+      "source_sha256": "a33439a7d5e21cc4b264d0517e8b2d2f02b49b1708da9558e4e157cdf8cc5894"
+    },
+    {
+      "file": "engines/baselines/utils/str2bool.py",
+      "source_sha256": "38627cef8391cd9f0a3b159c3c904e982ee97cea81262f75557333e5020cbdaa"
+    },
+    {
+      "file": "engines/baselines/utils/timefeatures.py",
+      "source_sha256": "9019e07b5dc498469713b775391a63f190751aaa60991249714e98a349a9421e"
+    },
+    {
+      "file": "engines/baselines/utils/tools.py",
+      "source_sha256": "380d8b7c03360f06e102460c6e0f163c59fe1aaf0c79a4142bfd0eb5f8069acf"
+    },
+    {
+      "file": "engines/skutsp/exp/exp_basic.py",
+      "source_sha256": "31d6a658733c42126afa8eb3731b95ad672b6e34e52bbbac7dcab57f66c79670"
+    },
+    {
+      "file": "engines/skutsp/exp/exp_SKUTSP.py",
+      "source_sha256": "0c4720533a870ecdc33cc976e67f2920da337ce3409cb1a7c26b0fbb5aeeecae"
+    },
+    {
+      "file": "engines/skutsp/models/HED.py",
+      "source_sha256": "267316c5e194f9e59db5ad7e70d64369b9c5411e95613857168f76ed7e7bdcc4"
+    },
+    {
+      "file": "engines/skutsp/models/memd_imp.py",
+      "source_sha256": "64299c526e7ca2b70829cf196d8e83a807c272a591836c300523f8eb7fe5a9a2"
+    },
+    {
+      "file": "engines/skutsp/models/SKUTSP_model.py",
+      "source_sha256": "9d2365a4983651e2edcfd9c958ae1433357cb4de87aae9c073a528185edf3ccb"
+    },
+    {
+      "file": "engines/skutsp/models/TSA.py",
+      "source_sha256": "2f71e1a6bed3cebba7dd01a774292ae6f64260c4c0fa4db50ccde82137bf9fdb"
+    },
+    {
+      "file": "engines/skutsp/utils/metrics.py",
+      "source_sha256": "6006d3b662fec17b6847f555343ef3f0693ce941214d3665f90e17dd914c96b1"
+    },
+    {
+      "file": "engines/skutsp/utils/tools.py",
+      "source_sha256": "380d8b7c03360f06e102460c6e0f163c59fe1aaf0c79a4142bfd0eb5f8069acf"
+    },
+    {
+      "file": "reproducibility/cli.py",
+      "source_sha256": "581d4774f6d5239f06cc85391a7dcf2552f2689c62978e016517e6e4f25024a3"
+    },
+    {
+      "file": "reproducibility/runtime.py",
+      "source_sha256": "a27d0269664df3c01a137bb41f50a9693be04f96fb16fb8f827115a5861963a2"
+    },
+    {
+      "file": "reproducibility/__init__.py",
+      "source_sha256": "c6b7b456d324be7166662a0eb5eb2e9421ebf4f733d9cfec826c2ff58c00e186"
+    },
+    {
+      "file": "scripts/run_suite.py",
+      "source_sha256": "40aa2dde598b118533ba296b2b5d058d51c65fc3e5342e9d0fa4faee56ff4d04"
+    },
+    {
+      "file": "scripts/smoke_test.py",
+      "source_sha256": "09b8d5168223a7ea9ccab262a04e627ad97333604e213be16a9c4674a9ca454b"
+    },
+    {
+      "file": "scripts/verify_data.py",
+      "source_sha256": "3427961898a175366ef33de057a43a77fa7886109ccaf1bba5f1efca5c8243b8"
+    },
+    {
+      "file": "engines/skutsp/data/data_loader.py",
+      "source_sha256": "7e4d4b2685e0d7d43c8c8c5a9ed5a956533f22c01141817ed7563fc47e1a9c86"
+    },
+    {
+      "file": "engines/skutsp/data/gra_memd_processor.py",
+      "source_sha256": "debe095d2200077e4be8b7e669233205dc07c4a4ddec6df8a5b9305cfe41b3dd"
+    },
+    {
+      "file": "engines/baselines/data/data_loader.py",
+      "source_sha256": "8562d2e738423ca33413b8c83c9b5f8076d8395cf04c9f5530c2a5b187c1a454"
+    }
+  ]
+}

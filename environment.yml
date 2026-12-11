@@ -1,0 +1,8 @@
+name: skutsp-reproduction
+channels:
+  - defaults
+dependencies:
+  - python=3.8.20
+  - pip
+  - pip:
+      - -r requirements.txt

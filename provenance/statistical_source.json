@@ -1,0 +1,13 @@
+{
+  "source": "Author MSIS_baseline_models.py",
+  "source_sha256": "5e0c3d2b95cd655b9c8fdeef20fa6d8d4d153c006016d231c82849e0621b74f6",
+  "methods": [
+    "_determine_seasonality",
+    "calculate_naive_error",
+    "_naive_model",
+    "_seasonal_naive_model",
+    "_ets_model",
+    "_calculate_ets_intervals",
+    "_auto_arima_model"
+  ]
+}
