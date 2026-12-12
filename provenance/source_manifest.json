@@ -308,12 +308,20 @@
       "source_sha256": "cfd14a6423e5263b88970a608b9278c74c7bd8ecdc5f3e60098de424767a7b09"
     },
     {
-      "file": "run_informer.py",
-      "source_sha256": "7362aafe73d8c043d33ed85c66974593f219e0ad40ff9a2f1186ae96ca1c098a"
+      "file": "baselines/main_informer.py",
+      "source_sha256": "85589899fb6175c6f7cf62c37e4b54b22531c67395bb251952aa44d856d0affa"
     },
     {
-      "file": "run_xgboost.py",
+      "file": "engines/baselines/exp/exp_xgboost.py",
       "source_sha256": "ee80267a1aee2472ece38fb89c3ffafd1d21f771a1020c91967dc47ac84250ce"
+    },
+    {
+      "file": "baselines/main_xgboost.py",
+      "source_sha256": "81d79cc0585500461e45d93647c20c3223cad67b5efb8032437c32c6444ea3b3"
+    },
+    {
+      "file": "configs/XGBoost.json",
+      "source_sha256": "a15ff3c435d9fce912fce22952e8a8dd556a81935c883c5ade84eb5d971ea8d7"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "model": "Informer",
-  "source_entry": "run_informer.py",
+  "source_entry": "baselines/main_informer.py",
   "default_seed": 2023,
   "parameters": {
     "model": "informer",

@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 PROJECT = Path(__file__).resolve().parents[1]
-BASELINES = ['Informer', 'DLinear', 'Crossformer', 'iTransformer', 'PatchTST',
+BASELINES = ['XGBoost', 'Informer', 'DLinear', 'Crossformer', 'iTransformer', 'PatchTST',
              'ModernTCN', 'TPGN', 'TimeMixer']
 
 
@@ -67,5 +67,8 @@ def main(default_model=None, allowed_models=None):
         parser.error('--epochs must be positive')
     if options.batch_size is not None and options.batch_size < 1:
         parser.error('--batch-size must be positive')
-    from reproducibility.runtime import run
+    if options.model == 'XGBoost':
+        from engines.baselines.exp.exp_xgboost import run
+    else:
+        from reproducibility.runtime import run
     run(options)

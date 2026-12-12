@@ -66,8 +66,8 @@ python run_baselines.py --model all --dataset B --device cuda:0
 Run XGBoost:
 
 ```bash
-python run_xgboost.py --dataset A --output-dir outputs/XGBoost_A
-python run_xgboost.py --dataset B --output-dir outputs/XGBoost_B
+python run_baselines.py --model XGBoost --dataset A --output-dir outputs/XGBoost_A
+python run_baselines.py --model XGBoost --dataset B --output-dir outputs/XGBoost_B
 ```
 
 After training SKUTSP on Dataset B, run the statistical comparison with Naive, Seasonal Naive, ETS, and AutoARIMA:
@@ -96,9 +96,8 @@ MIF feature decomposition runs before neural training. `SKUTSP_Model` uses the M
 
 ```text
 main.py                         SKUTSP entry point
-run_baselines.py                Neural baseline entry point
-run_informer.py                 Informer entry point
-run_xgboost.py                  XGBoost entry point
+run_baselines.py                Unified baseline entry point
+baselines/                      Individual baseline launchers
 run_statistical_baselines.py    Statistical evaluation
 configs/                        Model and training parameters
 engines/skutsp/                 SKUPool, MIF, TSA, HED, and training

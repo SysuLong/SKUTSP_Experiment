@@ -1,10 +1,8 @@
 """Direct multi-horizon XGBoost forecasts from historical SKUPool windows."""
-import argparse
 from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
-import sys
 
 import numpy as np
 import pandas as pd
@@ -47,16 +45,43 @@ def load_split(root,split,history,means,columns=None):
     return dict(x=x,calendar=calendar,y=y,truth=original_y,scales=scales,columns=cols,rows=rows,origins=origins)
 
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--project',type=Path,default=Path(__file__).resolve().parent)
-    parser.add_argument('--dataset',choices=['A','B'],required=True)
-    parser.add_argument('--data-root',type=Path)
-    parser.add_argument('--output-dir',type=Path,required=True)
-    parser.add_argument('--threads',type=int,default=2)
-    opts=parser.parse_args()
-    root=(opts.data_root or opts.project/'data'/opts.dataset).resolve()
-    output=opts.output_dir.resolve();output.mkdir(parents=True,exist_ok=False)
+PROJECT = Path(__file__).resolve().parents[3]
+
+
+def run(opts):
+    config=json.loads((PROJECT/'configs/XGBoost.json').read_text(encoding='utf-8'))
+    settings=dict(config['parameters'])
+    if opts.config:
+        custom=json.loads(opts.config.read_text(encoding='utf-8'))
+        settings.update(custom.get('parameters',custom))
+    for expression in opts.set:
+        key,separator,value=expression.partition('=')
+        if not separator or key not in settings:
+            raise ValueError('Use --set EXISTING_KEY=JSON; unknown parameter: '+key)
+        settings[key]=json.loads(value)
+    for option,key in [('epochs','num_boost_round'),('learning_rate','learning_rate'),('patience','early_stopping_rounds')]:
+        value=getattr(opts,option)
+        if value is not None:settings[key]=value
+    seed=config['default_seed'] if opts.seed is None else opts.seed
+    settings.update(seed=seed,nthread=opts.threads)
+    if opts.show_config:
+        print(json.dumps({'model':'XGBoost','dataset':opts.dataset,'seed':seed,'parameters':settings},indent=2))
+        return
+    if opts.mode not in ['train','smoke']:
+        raise ValueError('XGBoost supports --mode train or smoke.')
+    root=(opts.data_root or PROJECT/'data'/opts.dataset).resolve()
+    suffix=datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+    output=(opts.output_dir/'XGBoost' if opts.output_dir else PROJECT/'outputs'/('XGBoost_'+opts.dataset+'_'+suffix)).resolve()
+    output.mkdir(parents=True,exist_ok=True)
+    if (output/'run.json').exists():
+        raise FileExistsError('This directory already contains a run: '+str(output))
+    if opts.mode=='smoke':
+        from reproducibility.runtime import smoke_data
+        root=smoke_data(root,output/'smoke_data',8 if opts.dataset=='A' else 16)
+        settings.update(num_boost_round=2,early_stopping_rounds=1)
+    num_boost_round=settings.pop('num_boost_round')
+    early_stopping_rounds=settings.pop('early_stopping_rounds')
+    params=settings
     history=8 if opts.dataset=='A' else 16
     mf=pd.read_csv(root/'sku_store_mean.csv',dtype={'sku_id':str,'store_id':str})
     assert not mf.duplicated(['sku_id','store_id']).any()
@@ -64,11 +89,8 @@ def main():
     train=load_split(root,'train',history,means)
     validation=load_split(root,'test',history,means,train['columns'])
     test=load_split(root,'pred',history,means,train['columns'])
-    params=dict(max_depth=4,learning_rate=0.05,subsample=0.8,colsample_bytree=0.8,
-                eval_metric=['rmse','mae'],objective='reg:squarederror',nthread=opts.threads,
-                seed=42,tree_method='hist')
-    record=dict(model='XGBoost',dataset=opts.dataset,seed=42,mode='train',started=datetime.now().isoformat(),
-                parameters=params,history=history,horizon=3,num_boost_round=100,early_stopping_rounds=30,
+    record=dict(model='XGBoost',dataset=opts.dataset,seed=seed,mode=opts.mode,started=datetime.now().isoformat(),
+                parameters=params,history=history,horizon=3,num_boost_round=num_boost_round,early_stopping_rounds=early_stopping_rounds,
                 input_columns=train['columns'],input_construction='flattened historical covariates and clipped normalized sales; known calendar at each forecast date',
                 training_target='sales / supplied SKU-store mean, clipped to [0,5]',
                 checkpoint_selection='minimum validation MAE on normalized training target, separately for each horizon',
@@ -82,8 +104,8 @@ def main():
             features=np.column_stack([split['x'],split['calendar'][:,horizon,:]])
             matrices.append(xgb.DMatrix(features,label=split['y'][:,horizon],nthread=opts.threads))
         evaluation={}
-        model=xgb.train(params,matrices[0],num_boost_round=100,evals=[(matrices[0],'train'),(matrices[1],'validation')],
-                        early_stopping_rounds=30,evals_result=evaluation,verbose_eval=50)
+        model=xgb.train(params,matrices[0],num_boost_round=num_boost_round,evals=[(matrices[0],'train'),(matrices[1],'validation')],
+                        early_stopping_rounds=early_stopping_rounds,evals_result=evaluation,verbose_eval=50)
         model.save_model(output/f'horizon_{horizon+1}.ubj')
         prediction=model.predict(matrices[2],iteration_range=(0,model.best_iteration+1)).astype(np.float64)*test['scales']
         predictions.append(prediction)
@@ -107,7 +129,3 @@ def main():
     pd.DataFrame(history_rows).to_csv(output/'loss_history.csv',index=False)
     save(output/'selection.json',selection);save(output/'metrics.json',metrics)
     print(json.dumps(metrics,indent=2),flush=True)
-
-
-if __name__=='__main__':
-    main()
