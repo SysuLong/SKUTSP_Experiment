@@ -32,7 +32,7 @@ def main(default_model=None, allowed_models=None):
     parser.add_argument('--checkpoint', type=Path, help='Checkpoint from this package; requires the adjacent scaler.npz.')
     parser.add_argument('--output-dir', type=Path, help='New directory for this run; it must not already contain a run.')
     parser.add_argument('--set', action='append', default=[], metavar='KEY=JSON', help='Override a source model parameter, e.g. n_heads=4.')
-    parser.add_argument('--show-config', action='store_true', help='Print selected source settings before resolving data-derived input dimensions.')
+    parser.add_argument('--show-config', action='store_true', help='Print model parameters before resolving input dimensions.')
     options = parser.parse_args()
     if options.model == 'all':
         if options.config or options.checkpoint:
