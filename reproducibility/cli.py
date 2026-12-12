@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 PROJECT = Path(__file__).resolve().parents[1]
-BASELINES = ['DLinear', 'Crossformer', 'iTransformer', 'PatchTST',
+BASELINES = ['Informer', 'DLinear', 'Crossformer', 'iTransformer', 'PatchTST',
              'ModernTCN', 'TPGN', 'TimeMixer']
 
 

@@ -144,8 +144,8 @@
     },
     {
       "file": "docs/PROTOCOL.md",
-      "sha256": "5c4c1ab1416e3e45fd39b3ebff3aef7eb47dd0279f6622abd08c47e75629b912",
-      "bytes": 3452
+      "sha256": "30ebaee71e1a29515b9da5c51b33c4b93e3a2f0151f830a7394565b295eea395",
+      "bytes": 3447
     },
     {
       "file": "engines/baselines/data/data_loader.py",
@@ -374,8 +374,8 @@
     },
     {
       "file": "provenance/source_manifest.json",
-      "sha256": "a4cdfb2badc4bfc78ca474ad4c81faa7a3f785468a42cb1fc477e2aa3fb004d4",
-      "bytes": 10884
+      "sha256": "40d018aed80cf02a17fa87084498ae4c51a33a0dfa21bda75bc73781d0a19dd8",
+      "bytes": 12458
     },
     {
       "file": "provenance/statistical_source.json",
@@ -384,8 +384,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "caeb583d295d08118009a90579362122c18b64ea514951ee3c4b64d18f3987f2",
-      "bytes": 5166
+      "sha256": "fd832b634207ff3c987e4d5543f8444a4cc355564fd0e61752fdf026aba1b8fd",
+      "bytes": 5517
     },
     {
       "file": "reproducibility/__init__.py",
@@ -394,13 +394,13 @@
     },
     {
       "file": "reproducibility/cli.py",
-      "sha256": "d2308c31856ecd65f5fe2b057e617d09561c51ba1ba565167594432a11dc07bb",
-      "bytes": 3955
+      "sha256": "24bdb1a57cda55c4684da7cf753fe18a91ab412a66c2a6dfcdd2f93c9669df32",
+      "bytes": 3967
     },
     {
       "file": "reproducibility/runtime.py",
-      "sha256": "a7e04dabd561a9f6ad4a0a203e79fda79159688ef787fb52dbdacc7bdfbad708",
-      "bytes": 19161
+      "sha256": "4da09a4318416ef86ba0ad7ecf763478f654335be3f5dd16e38b4710511aca54",
+      "bytes": 19271
     },
     {
       "file": "reproducibility/statistical_evaluation.py",
@@ -414,8 +414,8 @@
     },
     {
       "file": "requirements.txt",
-      "sha256": "19b3b31b446cb5f4255cc99079cff7d315346c274ac808901bf7809bb1321312",
-      "bytes": 321
+      "sha256": "5935fb07359430ece48d4ddbdb1f0fb60c1e47dfb04c45560b7841ed06f54f49",
+      "bytes": 337
     },
     {
       "file": "run_baselines.py",
@@ -446,6 +446,56 @@
       "file": "scripts/verify_data.py",
       "sha256": "08435f69512107745ef633ee5c3b1a7bc1961757c9355fdf2e2b1ddd16f6812f",
       "bytes": 3333
+    },
+    {
+      "file": "configs/Informer.json",
+      "sha256": "991a317daf054627018f173c09fa75a8ef8feefa02af8c0f8407d32037405ce4",
+      "bytes": 2595
+    },
+    {
+      "file": "engines/baselines/exp/exp_informer.py",
+      "sha256": "1ede98b96e05748b648a3d7465e42b9422267c59c115a7e58286e82ff89442d0",
+      "bytes": 29008
+    },
+    {
+      "file": "engines/baselines/models_informer/attn.py",
+      "sha256": "29a93070c9be5f63fa5a4708b71dab1bc368bb25ac77e5199d1ce89d0b14a20f",
+      "bytes": 5873
+    },
+    {
+      "file": "engines/baselines/models_informer/decoder.py",
+      "sha256": "0c63feedfd08920b7536278997d0f5c90c4f85df64c3e0b24c8b1c2cfb6ba326",
+      "bytes": 1824
+    },
+    {
+      "file": "engines/baselines/models_informer/embed.py",
+      "sha256": "6f8e9a0b8f6484cfdd0438d57e546be94f92b85846e8c18f96135251cc998b76",
+      "bytes": 4151
+    },
+    {
+      "file": "engines/baselines/models_informer/encoder.py",
+      "sha256": "27a7259dc96fa8fdf975f5f732aded440802a1b60e1fdc150bc2b3efc7fe6d1e",
+      "bytes": 3461
+    },
+    {
+      "file": "engines/baselines/models_informer/model.py",
+      "sha256": "6118a0a543dc1b5633e4c51950a52363fa7acaef99dd1c2a0914104d45e3c4d3",
+      "bytes": 6340
+    },
+    {
+      "file": "engines/baselines/sam.py",
+      "sha256": "a0e9baa2d643cac79554981a507d358c9651c4795adf99cfd65425561fb482d6",
+      "bytes": 2558
+    },
+    {
+      "file": "run_informer.py",
+      "sha256": "7362aafe73d8c043d33ed85c66974593f219e0ad40ff9a2f1186ae96ca1c098a",
+      "bytes": 102
+    },
+    {
+      "file": "run_xgboost.py",
+      "sha256": "cc70d4a75ba223e948f9faec5169447026c1d1907a06461dc32fa363b6813915",
+      "bytes": 7058
     }
   ]
 }

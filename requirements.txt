@@ -10,3 +10,4 @@ einops==0.8.1
 EMD-signal==1.6.4
 statsmodels==0.14.1
 pmdarima==2.0.4
+xgboost==2.1.4

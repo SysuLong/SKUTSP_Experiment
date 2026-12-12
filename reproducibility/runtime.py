@@ -108,6 +108,9 @@ def make_experiment(model, args):
     if model == 'SKUTSP':
         from exp.exp_SKUTSP import Exp_skutsp
         cls = Exp_skutsp
+    elif model == 'Informer':
+        from exp.exp_informer import Exp_Informer
+        cls = Exp_Informer
     elif model == 'Crossformer':
         from exp.exp_crossformer import Exp_crossformer
         cls = Exp_crossformer

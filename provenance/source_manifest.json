@@ -274,6 +274,46 @@
     {
       "file": "engines/baselines/data/data_loader.py",
       "source_sha256": "8562d2e738423ca33413b8c83c9b5f8076d8395cf04c9f5530c2a5b187c1a454"
+    },
+    {
+      "file": "configs/Informer.json",
+      "source_sha256": "3320b3b834011a5ebe9e7e76e0110a45f9a8a302561d58b28b7c97fb5446cd97"
+    },
+    {
+      "file": "engines/baselines/exp/exp_informer.py",
+      "source_sha256": "1ede98b96e05748b648a3d7465e42b9422267c59c115a7e58286e82ff89442d0"
+    },
+    {
+      "file": "engines/baselines/models_informer/attn.py",
+      "source_sha256": "8902276c327f3cc0c75d2dcc282f577d8c14f34154986373af2e1208e737f641"
+    },
+    {
+      "file": "engines/baselines/models_informer/decoder.py",
+      "source_sha256": "0c63feedfd08920b7536278997d0f5c90c4f85df64c3e0b24c8b1c2cfb6ba326"
+    },
+    {
+      "file": "engines/baselines/models_informer/embed.py",
+      "source_sha256": "6f8e9a0b8f6484cfdd0438d57e546be94f92b85846e8c18f96135251cc998b76"
+    },
+    {
+      "file": "engines/baselines/models_informer/encoder.py",
+      "source_sha256": "27a7259dc96fa8fdf975f5f732aded440802a1b60e1fdc150bc2b3efc7fe6d1e"
+    },
+    {
+      "file": "engines/baselines/models_informer/model.py",
+      "source_sha256": "a5654e28f36a673213269a462416633dfdad187f617289df6baf76e3dfba0884"
+    },
+    {
+      "file": "engines/baselines/sam.py",
+      "source_sha256": "cfd14a6423e5263b88970a608b9278c74c7bd8ecdc5f3e60098de424767a7b09"
+    },
+    {
+      "file": "run_informer.py",
+      "source_sha256": "7362aafe73d8c043d33ed85c66974593f219e0ad40ff9a2f1186ae96ca1c098a"
+    },
+    {
+      "file": "run_xgboost.py",
+      "source_sha256": "ee80267a1aee2472ece38fb89c3ffafd1d21f771a1020c91967dc47ac84250ce"
     }
   ]
 }
