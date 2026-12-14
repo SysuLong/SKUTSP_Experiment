@@ -12,7 +12,7 @@ MIF preprocessing selects GRA channels from training data. MEMD runs separately 
 
 Model parameters are in `configs/`, and resolved parameters are saved with each run. SKUTSP uses hidden dimension 128, feed-forward dimension 512, 4 attention heads, 3 encoder blocks, 4 decoder levels, dropout 0.1, and batch size 128.
 
-SKUTSP uses AdamW with learning rate 0.0005, weight decay 0.0001, and a cosine learning-rate schedule whose minimum-to-initial ratio is 0.05. It trains for up to 100 epochs with patience 15. Neural baselines use Adam and their configured learning-rate schedules and patience. The checkpoint with the lowest validation loss is selected. Neural models use L1 loss. Default seeds are 42 for SKUTSP and XGBoost, and 2023 for neural baselines.
+SKUTSP uses Muon with learning rate 0.0005, weight decay 0.0001, and a cosine learning-rate schedule whose minimum-to-initial ratio is 0.05. It trains for up to 100 epochs with patience 15. Neural baselines use Adam and their configured learning-rate schedules and patience. The checkpoint with the lowest validation loss is selected. Neural models use L1 loss. Default seeds are 42 for SKUTSP and XGBoost, and 2023 for neural baselines.
 
 SKU/store-normalized training targets are clipped to [0, 5]. Final evaluation applies one inverse standardization and the supplied SKU/store scale factor. Targets are the original, unclipped sales values; predictions are not clipped. Every final-test window is evaluated.
 

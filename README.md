@@ -114,3 +114,5 @@ Generated training outputs and extracted CSV files are ignored by Git. The compr
 ## Source attribution
 
 SKUTSP source: [SysuLong/SKUTSP_model](https://github.com/SysuLong/SKUTSP_model), commit `18355b703c75ae3f5bfaada667c488e9c144c492`. Source records are in `provenance/`. The baseline license is preserved in [LICENSE.baselines](LICENSE.baselines).
+
+Muon kernels: [KellerJordan/Muon](https://github.com/KellerJordan/Muon), commit `f98f1cacc0263b04290753e32be8d498c1efc806`, under the [MIT license](LICENSE.muon).

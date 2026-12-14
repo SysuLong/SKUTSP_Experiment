@@ -64,7 +64,9 @@
       0
     ],
     "target": "num",
-    "optimizer": "AdamW",
+    "optimizer": "Muon",
+    "muon_lr": 0.0005,
+    "muon_momentum": 0.95,
     "cosine_min_lr_ratio": 0.05
   }
 }

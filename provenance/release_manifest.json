@@ -59,8 +59,8 @@
     },
     {
       "file": "configs/iTransformer.json",
-      "sha256": "58a430b3a2bc5557ff4b90ccfe0be331a92d0772548b2eaacf08e164a5db6b50",
-      "bytes": 4327
+      "sha256": "9b6ed3efe098996defc63f132b27da9739c39820a9b74ff291f144c16068a464",
+      "bytes": 4329
     },
     {
       "file": "configs/ModernTCN.json",
@@ -69,13 +69,13 @@
     },
     {
       "file": "configs/PatchTST.json",
-      "sha256": "55faf22715a0a2d22c55725b5935d094d84b041e4f314531c735a3deeeab510e",
-      "bytes": 4316
+      "sha256": "d1e6dca93fd2f6a1b54727f66d61a5e49ab83e87b8ac6b4e6c7a6c83d9eeac9e",
+      "bytes": 4318
     },
     {
       "file": "configs/SKUTSP.json",
-      "sha256": "2554652dc3676237052cf5be5717fb19897a10cad39ea96a2a7b8a0c576d1ab5",
-      "bytes": 1577
+      "sha256": "1f83360f22dbdec91fe0e860ac8c0437359ef5184f807b316fddcf5568cde60f",
+      "bytes": 1628
     },
     {
       "file": "configs/TimeMixer.json",
@@ -144,8 +144,8 @@
     },
     {
       "file": "docs/PROTOCOL.md",
-      "sha256": "30ebaee71e1a29515b9da5c51b33c4b93e3a2f0151f830a7394565b295eea395",
-      "bytes": 3447
+      "sha256": "52026371e08a76f9001225ee879cb29c2f4b50c1d2c5243ab6fe1d47bfa4a979",
+      "bytes": 3446
     },
     {
       "file": "engines/baselines/data/data_loader.py",
@@ -319,8 +319,8 @@
     },
     {
       "file": "engines/skutsp/exp/exp_SKUTSP.py",
-      "sha256": "87ed147ec5fcea7e42db3fb226394c8bad91e1833e4c3b92d7a990b331b3cdd5",
-      "bytes": 14101
+      "sha256": "aea151870ee938b9af9dda23dca8af2eb5af1e4ac6a08213dab777c2d3c2fae5",
+      "bytes": 14412
     },
     {
       "file": "engines/skutsp/models/HED.py",
@@ -354,8 +354,8 @@
     },
     {
       "file": "engines/skutsp/utils/tools.py",
-      "sha256": "598ed0b44d82c0fead6c9785525f379c32f97d741b5cc82eb3c98363d6360d86",
-      "bytes": 6467
+      "sha256": "f2c44ee3bcfb6e4dec75fbb8107499ff94aff960cc5995c6fa40a521c5711431",
+      "bytes": 6957
     },
     {
       "file": "environment.yml",
@@ -384,8 +384,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "6e3ee8ba3c2be1f31071b6879fbb112ba79389a6365a9323e30bcd74b3db146a",
-      "bytes": 5510
+      "sha256": "0b78e426daa028423e24176f28abf48724d29cbac5cdd383b06d863ebaddab2c",
+      "bytes": 5676
     },
     {
       "file": "reproducibility/__init__.py",
@@ -506,6 +506,26 @@
       "file": "engines/baselines/exp/exp_xgboost.py",
       "sha256": "849138958c7c782984341cebab2554f443586cfe06acc5ea34622446aac5b844",
       "bytes": 8250
+    },
+    {
+      "file": "LICENSE.muon",
+      "sha256": "8c8d17398ecce3dd3fcb1bb77b5d268a427f8250f364ac655c9b38df5b693f6b",
+      "bytes": 1070
+    },
+    {
+      "file": "engines/skutsp/optimizers/__init__.py",
+      "sha256": "35deaec572c074c1613e4118cab5cfea6c3ae110d3305577538e4986d3bcfe47",
+      "bytes": 23
+    },
+    {
+      "file": "engines/skutsp/optimizers/muon.py",
+      "sha256": "0d8f24d8c8452165a815b677e1f0c4793f3a8418eca400ae1974582c6727731e",
+      "bytes": 4670
+    },
+    {
+      "file": "provenance/muon_source.json",
+      "sha256": "865c42b49c7e1deeb6218c5d5eeb8d700c04aab1b89a6c6bf3e94593a5232318",
+      "bytes": 379
     }
   ]
 }

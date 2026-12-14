@@ -1,6 +1,7 @@
 from data.data_loader import Dataset_SKUPool
 from exp.exp_basic import Exp_Basic
 from models.SKUTSP_model import SKUTSP_Model
+from optimizers import Muon
 from utils.tools import EarlyStopping, adjust_learning_rate
 from utils.metrics import metric
 import numpy as np
@@ -94,6 +95,11 @@ class Exp_skutsp(Exp_Basic):
         return data_set, data_loader
 
     def _select_optimizer(self):
+        if self.args.optimizer == 'Muon':
+            model_optim = Muon(self.model, self.args)
+            with open('optimizer_groups.json', 'w', encoding='utf-8') as stream:
+                json.dump(model_optim.description, stream, indent=2)
+            return model_optim
         optimizer_class = getattr(optim, self.args.optimizer)
         model_optim = optimizer_class(self.model.parameters(), lr=self.args.learning_rate,
                                       weight_decay=self.args.weight_decay)

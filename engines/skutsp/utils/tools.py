@@ -4,6 +4,15 @@ import torch
 import matplotlib.pyplot as plt
 import pandas as pd
 def adjust_learning_rate(optimizer, epoch, args):
+    if args.optimizer == 'Muon':
+        if args.lradj != 'cosine':
+            raise ValueError('Muon requires lradj=cosine.')
+        ratio = args.cosine_min_lr_ratio + (1 - args.cosine_min_lr_ratio) * 0.5 * (
+            1 + math.cos(math.pi * epoch / args.train_epochs))
+        for group in optimizer.param_groups:
+            group['lr'] = group['initial_lr'] * ratio
+        print('Updating learning rates: ' + str([g['lr'] for g in optimizer.param_groups]))
+        return
 
     if args.lradj=='type1':
         lr_adjust = {epoch: args.learning_rate * (0.5 ** ((epoch-1) // 1))}
